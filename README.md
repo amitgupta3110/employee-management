@@ -12,29 +12,7 @@ This is an **Employee Management System** built using **ReactJS**. The applicati
 
 ## Setup Instructions
 
-1. **Install Dependencies**  
-    Clone the repository and install the necessary dependencies:
-   ```bash
-   git clone https://github.com/your-repository/employee-management-system
-   cd employee-management-system
-   npm install
-   LocalStorage Setup
-   Before running the application, ensure that localStorage is initialized with data. In the App.jsx file, there is a commented-out section for initializing localStorage. Uncomment the following lines in App.jsx:
-   ```
 
-js
-Copy code
-// localStorage.clear();
-// setLocalStorage();
-This will populate the localStorage with initial data (such as user credentials and tasks) when you first run the app.
-
-Running the Application
-Once the dependencies are installed and localStorage is set up, start the development server:
-
-bash
-Copy code
-npm start
-The application will be available at http://localhost:3000.
 
 Credentials
 The system has the following initial credentials:
