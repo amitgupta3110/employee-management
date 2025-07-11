@@ -13,8 +13,7 @@ const App = () => {
   const [userData, setUserData] = useContext(AuthContext);
 
   useEffect(() => {
-    //Run below two lines before runing whole application to store data in local storage
-    // localStorage.clear();
+    
     setLocalStorage();
 
     // Load the logged-in user's data from localStorage on initial load
